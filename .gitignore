@@ -127,30 +127,5 @@ azureml-setup
 *.npy
 #图片文件
 
-*/*.jpg
-*/*.svg
-*/*.png
-/raw_folder
-/temp_folder
-/shiyitu
-/mpii_clip_dcrf_labelmap_plus
-demo.py
-draw_zhuzhuang.py
-find_yinger.py
-/lib/utils/draw*
-/lib/utils/get_bar_graph.py
-environment.yaml
-train.sh
-semipose_train.sh
-README_old.md
-requirements_old.txt
 
 # config
-/experiments/mix_mpii_ai/hrnet/*seed500.yaml
-/experiments/mix_mpii_ai/hrnet/*seed1000.yaml
-/experiments/mix_mpii_ai/hrnet/*seed1500.yaml
-/experiments/mix_mpii_ai/hrnet/*seed2000.yaml
-/experiments/mix_mpii_ai/res18/生成*
-/experiments/mix_mpii_ai/semipose_hrnet/*seed1000.yaml
-/experiments/mix_mpii_ai/semipose_hrnet/*seed2000.yaml
-/experiments/mix_coco_coco/res18_old
