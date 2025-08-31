@@ -127,5 +127,7 @@ azureml-setup
 *.npy
 #图片文件
 
+/lib/utils/draw*
+/lib/utils/get_bar_graph.py
 
 # config
