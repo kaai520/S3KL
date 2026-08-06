@@ -11,4 +11,4 @@ sh semipose_train.sh
 ```
 
 # Dataset
-The release of our proposed VFSSKep dataset is currently under review and will be available soon. For early access or further information, please contact: kayjoe0723@gmail.com
+You can download our VFSSKep dataset from [BaiduYun](https://pan.baidu.com/s/1wROnfOeocPMWKaCuiTVCcA?pwd=s3kl).
